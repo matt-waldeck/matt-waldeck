@@ -11,7 +11,7 @@ I'm a network admin from Ontario, Canada and this is where I keep all my persona
 </a>
 
 <h3>What I'm up to</h3>
-💻 <b>Currently working on: </b>Celeste<br>
+💻 <b>Currently working on: </b>Beacon<br>
 💡 <b>What I'm learning: </b>Security in the Homelab<br>
 📚 <b>What I'm reading: </b>Dungeon Crawler Carl, Book 6<br>
 🎮 <b>What I'm playing: </b>Hogwarts Legacy<br>
